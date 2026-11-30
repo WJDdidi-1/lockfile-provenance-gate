@@ -4,6 +4,11 @@ All notable changes to this project are documented in this file.
 
 ## Unreleased
 
+### Changed
+
+- CI now also runs the test suite on Node 24 and 26 (both LTS releases).
+  The supported range (`>=18`) is unchanged.
+
 ## 0.3.0 - 2026-11-25
 
 ### Fixed
