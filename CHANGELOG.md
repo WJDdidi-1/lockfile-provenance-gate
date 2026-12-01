@@ -6,8 +6,9 @@ All notable changes to this project are documented in this file.
 
 ### Changed
 
-- CI now also runs the test suite on Node 24 and 26 (both LTS releases).
-  The supported range (`>=18`) is unchanged.
+- `engines.node` is now `>=22`. Node 18 and 20 (both past end of life) are
+  dropped from the CI matrix, which now covers Node 22, 24 and 26. Node 20
+  may still work, but it is no longer tested or supported.
 
 ## 0.3.0 - 2026-11-25
 

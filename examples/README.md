@@ -1,7 +1,7 @@
 # Runnable examples
 
 Three self-contained, offline examples of the gate. They need no install and no
-network access: clone the repository, use Node.js 18 or newer, and run them
+network access: clone the repository, use Node.js 22 or newer, and run them
 from the repository root.
 
 > **The bundles here are generated test data, not real registry attestations.**
